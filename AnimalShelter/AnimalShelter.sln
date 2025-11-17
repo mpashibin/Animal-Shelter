@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnimalShelter", "AnimalShelter.csproj", "{3132390D-7AC5-4EBE-92C5-84E15813F688}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3132390D-7AC5-4EBE-92C5-84E15813F688}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3132390D-7AC5-4EBE-92C5-84E15813F688}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3132390D-7AC5-4EBE-92C5-84E15813F688}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3132390D-7AC5-4EBE-92C5-84E15813F688}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6BB43F3A-C729-47CC-9781-F50D34B3D499}
+	EndGlobalSection
+EndGlobal
